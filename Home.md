@@ -24,7 +24,7 @@ Welcome to the algorithm wiki!
 
 
 * SwExpertAcademy   
-    238282. 미생물 격리   
+    * 2382. 미생물 격리   
       https://github.com/fksdud456/algorithm/blob/swexpert/src/swexpert/SolutionMicrobe.java
       https://www.swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV597vbqAH0DFAVl  
     
