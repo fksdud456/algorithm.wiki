@@ -3,7 +3,7 @@ Welcome to the algorithm wiki!
 # Solving Problem List  
 * Baekjoon  
     * 톱니바퀴   
-    source path : algorithm/src/baekjoon/MainGearwheel.java   
+    source path : https://github.com/algorithm/src/baekjoon/MainGearwheel.java   
     https://www.acmicpc.net/problem/14891   
 
     * 연산자 끼워넣기  
