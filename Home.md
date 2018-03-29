@@ -3,25 +3,25 @@ Welcome to the algorithm wiki!
 # Solving Problem List  
 * Baekjoon  
     * 톱니바퀴   
-    source path : https://github.com/algorithm/src/baekjoon/MainGearwheel.java   
+    source path : https://github.com/fksdud456/algorithm/tree/baekjoon/src/baekjoon/MainGearwheel.java   
     https://www.acmicpc.net/problem/14891   
 
     * 연산자 끼워넣기  
-    source path : src/algorithm/MainOperator.java   
+    source path : https://github.com/fksdud456/algorithm/tree/baekjoon/src/baekjoon/MainOperator.java   
     https://www.acmicpc.net/problem/14888   
 
     * 스타트와 링크  
-    source path : src/algorithm/MainStart.java   
+    source path : https://github.com/fksdud456/algorithm/tree/baekjoon/src/baekjoon/MainStart.java   
     https://www.acmicpc.net/problem/14889   
     * 시험 감독  
-    source path : src/algorithm/MainExamsupervisor.java  
+    source path : https://github.com/fksdud456/algorithm/tree/baekjoon/src/baekjoon/MainExamsupervisor.java  
     https://www.acmicpc.net/problem/13458  
     * 연구소  
-    source path : src/algorithm/MainLab.java  
+    source path : https://github.com/fksdud456/algorithm/tree/baekjoon/src/baekjoon/MainLab.java  
     https://www.acmicpc.net/problem/14502  
 
 
 * SwExpertAcademy   
     * 2382. 미생물 격리   
-    source path : algorithm/src/swexpert/SolutionMicrobe.java  
+    source path : https://github.com/fksdud456/algorithm/blob/swexpert/src/swexpert/SolutionMicrobe.java
     https://www.swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV597vbqAH0DFAVl  
